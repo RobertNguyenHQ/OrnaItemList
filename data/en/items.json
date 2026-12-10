@@ -8626,7 +8626,7 @@
     "rarity": 2,
     "rarity_key": "famed",
     "rarity_label": "Famed",
-    "description": "A token that can be redeemed in the Runeshop for any item.",
+    "description": "A token that can be used towards Runeshop purchases.",
     "element": null,
     "is_exotic": false,
     "is_community": false,
@@ -27094,8 +27094,12 @@
     "dropped_by": [],
     "dropped_by_raids": [],
     "material_for": [],
-    "quest_reward_from": [],
-    "reward_quests": [],
+    "quest_reward_from": [
+      "14d323be-7970-4c3e-905f-f774ac22ffdc"
+    ],
+    "reward_quests": [
+      "7d5eee10-cc4e-4299-bd21-7c103bb75660"
+    ],
     "summon_raids": [],
     "summon_note": null
   },
@@ -42482,8 +42486,7 @@
     ],
     "material_for": [],
     "quest_reward_from": [
-      "10a61fad-aec3-4398-b53e-7e2dbf1846c8",
-      "14d323be-7970-4c3e-905f-f774ac22ffdc"
+      "10a61fad-aec3-4398-b53e-7e2dbf1846c8"
     ],
     "reward_quests": [
       "3e3ba11f-4639-4680-b19d-8db04938d8cc",
@@ -42492,8 +42495,7 @@
       "2938a4fc-0938-4382-8221-d1f2df72f152",
       "800f8fd2-8bae-4a99-a9f9-bf1b3bc4f252",
       "85a82b8b-fc43-4863-b661-16ea0dc96e19",
-      "0e15f481-ca27-42c6-9e28-5fb41ae60184",
-      "3e4d6890-67e0-4f8e-a321-b870b58d43aa"
+      "0e15f481-ca27-42c6-9e28-5fb41ae60184"
     ],
     "summon_raids": [],
     "summon_note": null
