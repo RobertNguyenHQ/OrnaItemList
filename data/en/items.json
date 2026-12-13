@@ -11743,10 +11743,13 @@
     "dropped_by": [],
     "dropped_by_raids": [],
     "material_for": [],
-    "quest_reward_from": [],
+    "quest_reward_from": [
+      "18ff8da7-1f7a-4ac2-a2b8-9cab3f8c3512"
+    ],
     "reward_quests": [
       "f7b22d28-28e9-45a5-99eb-cee6a2d3c33f",
-      "25bb6dc9-26dd-4a10-80dc-4a41829378cc"
+      "25bb6dc9-26dd-4a10-80dc-4a41829378cc",
+      "1e5c7860-e096-4324-9809-50a49e3968a4"
     ],
     "summon_raids": [],
     "summon_note": null
@@ -26556,8 +26559,12 @@
     ],
     "dropped_by_raids": [],
     "material_for": [],
-    "quest_reward_from": [],
-    "reward_quests": [],
+    "quest_reward_from": [
+      "14d323be-7970-4c3e-905f-f774ac22ffdc"
+    ],
+    "reward_quests": [
+      "d1a6b8dc-6b85-4212-8dbf-6a677685bc7f"
+    ],
     "summon_raids": [],
     "summon_note": null
   },
@@ -27111,12 +27118,8 @@
     "dropped_by": [],
     "dropped_by_raids": [],
     "material_for": [],
-    "quest_reward_from": [
-      "14d323be-7970-4c3e-905f-f774ac22ffdc"
-    ],
-    "reward_quests": [
-      "7d5eee10-cc4e-4299-bd21-7c103bb75660"
-    ],
+    "quest_reward_from": [],
+    "reward_quests": [],
     "summon_raids": [],
     "summon_note": null
   },
