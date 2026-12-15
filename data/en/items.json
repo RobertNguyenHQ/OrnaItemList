@@ -4738,10 +4738,12 @@
     "material_for": [],
     "quest_reward_from": [
       "6532e314-413b-4d13-8a49-957ca4a87925",
+      "0080150a-ea45-45da-b29e-a84a6f0dc578",
       "70d9fdf6-b211-4ea9-84f3-29d48e9dafa5"
     ],
     "reward_quests": [
       "75c7d8fd-481c-4d15-af85-14986e2a36fa",
+      "cc3f27bf-76e2-4936-9c3f-38962c53d20f",
       "fa91f689-2e35-400d-a97a-4ca1724d771e"
     ],
     "summon_raids": [],
@@ -8632,7 +8634,7 @@
     "rarity": 2,
     "rarity_key": "famed",
     "rarity_label": "Famed",
-    "description": "A token that can be used towards Runeshop purchases.",
+    "description": "A token that can be redeemed in the Runeshop for any item.",
     "element": null,
     "is_exotic": false,
     "is_community": false,
@@ -33354,12 +33356,8 @@
     "dropped_by": [],
     "dropped_by_raids": [],
     "material_for": [],
-    "quest_reward_from": [
-      "0080150a-ea45-45da-b29e-a84a6f0dc578"
-    ],
-    "reward_quests": [
-      "81b0523c-af05-47ba-a307-3c505415db9b"
-    ],
+    "quest_reward_from": [],
+    "reward_quests": [],
     "summon_raids": [],
     "summon_note": null
   },
@@ -190271,10 +190269,14 @@
       "foresight": 0
     },
     "traits": [
+      "Follower Stats: +1%",
+      "Summon Stats: +1%",
       "Autocast: Projection of Yelbeghen (30%)",
       "Magic: +500 (Class: Valor)",
       "Follower Act: +10% (Class: Shadowmancy)",
       "Follower Stats: +15% (Class: Shadowmancy)",
+      "Ward Power: +10% (Class: Omnimancy)",
+      "Ward: +10% (Class: Omnimancy)",
       "Summon Spell Success: +30% (Class: Valhallan)",
       "Summon Stats: +25% (Class: Valhallan)",
       "Bestial Bond: Level 1 (Oracle)"
